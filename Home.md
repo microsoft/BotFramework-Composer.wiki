@@ -1,6 +1,6 @@
 Welcome to the Bot Framework Composer Wiki.
 
-[Get Started guide](https://github.com/microsoft/BotFramework-Composer#get-started)
+[Get Started with Composer &raquo;](https://github.com/microsoft/BotFramework-Composer#get-started)
 
 [Documentation for this project can be found here &raquo;](https://github.com/microsoft/BotFramework-Composer/tree/stable/docs)
 
