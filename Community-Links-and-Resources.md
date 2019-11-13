@@ -4,6 +4,8 @@ This page collects links to tutorials, samples, posts and other resources from m
 Bot Framework team member [@benbrown](https://github.com/benbrown) recorded this 30-minute tutorial demonstrating how to build a simple weather bot using Composer. This video is based on this [Microsoft Ignite 2019 workshop.](https://myignite.techcommunity.microsoft.com/sessions/81074?source=sessions)
 [Watch Now &raquo;](https://www.youtube.com/watch?v=ZNcfIgO8biw)
 
+Meanwhile, [@garypretty](https://github.com/garypretty), another Bot Framework team member, recorded [this overview of the new features and tools announced at this year's Ignite](https://www.youtube.com/watch?v=1CE86ftA-28).
+
 ### Composer Tour from @pauliom
 Thanks to [@pauliom](https://twitter.com/pauliom) for recording this in-depth review of Composer.
 [Watch Now &raquo;](https://www.youtube.com/watch?v=pWoj9Jmx0Oo)
