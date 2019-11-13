@@ -1,7 +1,7 @@
 This page collects links to tutorials, samples, posts and other resources from members of the open source community.  If you create of use to the Composer user community, please share it here.
 
 ### Build a Weather Bot
-Bot Framework team member [@benbrown](https://twitter.com/benbrown) recorded this 30-minute tutorial demonstrating how to build a simple weather bot using Composer. This video is based on this [Microsoft Ignite 2019 workshop].(https://myignite.techcommunity.microsoft.com/sessions/81074?source=sessions)
+Bot Framework team member [@benbrown](https://twitter.com/benbrown) recorded this 30-minute tutorial demonstrating how to build a simple weather bot using Composer. This video is based on this [Microsoft Ignite 2019 workshop.](https://myignite.techcommunity.microsoft.com/sessions/81074?source=sessions)
 [Watch Now &raquo;](https://www.youtube.com/watch?v=ZNcfIgO8biw)
 
 ### Composer Tour from @pauliom
