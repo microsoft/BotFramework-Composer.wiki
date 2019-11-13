@@ -1,5 +1,5 @@
 ### Build a Weather Bot
-Bot Framework team member [@benbrown](https://twitter.com/benbrown) recorded this 30-minute tutorial demonstrating how to build a simple weather bot using Composer.
+Bot Framework team member [@benbrown](https://twitter.com/benbrown) recorded this 30-minute tutorial demonstrating how to build a simple weather bot using Composer. This video is based on this [MS Ignite 2019 workshop](https://myignite.techcommunity.microsoft.com/sessions/81074?source=sessions)
 [Watch Now &raquo;](https://www.youtube.com/watch?v=ZNcfIgO8biw)
 
 ### Composer Tour from @pauliom
