@@ -6,6 +6,9 @@ Bot Framework team member [@benbrown](https://github.com/benbrown) recorded this
 
 Meanwhile, [@garypretty](https://github.com/garypretty), another Bot Framework team member, recorded [this comprehensive overview of the new Bot Framework features and tools announced at this year's Ignite](https://www.youtube.com/watch?v=1CE86ftA-28), including Composer.
 
+### Build a Weather Bot ... in Japanese!
+Community member [@annie](https://qiita.com/annie) wrote a version of the weather bot tutorial in Japanese. [Read here &raquo;](https://qiita.com/annie/items/076994fdaabed0de00f6)
+
 ### Composer Tour from @pauliom
 Thanks to [@pauliom](https://twitter.com/pauliom) for recording this in-depth review of Composer.
 [Watch Now &raquo;](https://www.youtube.com/watch?v=pWoj9Jmx0Oo)
